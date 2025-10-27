@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {
               1200,
               () => {
                 showOptions([
-                  { text: "Simular gratis", href: "https://painel.nixysensi.com/simulador" }
+                  { text: "Simular gratis", href: "https://nixy7sensi.github.io/Simulador/" }
                 ]);
               }
             );
